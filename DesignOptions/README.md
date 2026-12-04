@@ -1,5 +1,5 @@
-﻿This template supports Revit versions 2020 through 2026.
-In order to build your code to Revit 2025, you must install the .Net 8 SDK. 
+﻿This add-in supports Revit 2023 through 2027 (2020-2022 were dropped on 2026-12-03). To add a Revit version, add a "Debug RNN" / "Release RNN" pair to the csproj Configurations and the .slnx, plus a PropertyGroup for it in the csproj.
+In order to build for Revit 2025 or 2026 you need the .NET 8 SDK; Revit 2027 needs the .NET 10 SDK.
 To do so, go to the following link and download the .Net 8 SDK: 
 	https://dotnet.microsoft.com/download/dotnet/8.0
 

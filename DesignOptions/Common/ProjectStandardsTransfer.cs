@@ -367,10 +367,10 @@ namespace DesignOptions.Common
 
         private static long IdValue(ElementId id)
         {
-#if REVIT2024 || REVIT2025 || REVIT2026
-            return id.Value;
-#else
+#if REVIT2023
             return id.IntegerValue;
+#else
+            return id.Value;
 #endif
         }
 
