@@ -15,20 +15,22 @@ namespace DesignOptions
                 Debug.Print("Tab already exists.");
             }
 
-            // 2. Create ribbon panel 
+            // 2. Create ribbon panel
             RibbonPanel panel = Common.Utils.CreateRibbonPanel(app, tabName, "In Development");
 
             // 3. Create button data instances
             PushButtonData btnData1 = Cmd_LockedDesignOptions.GetButtonData();
             PushButtonData btnData2 = Cmd_TransferProjectStandards.GetButtonData();
+            PushButtonData btnData3 = Cmd_TransferProjectStandards_SecondApproach.GetButtonData();
 
             // 4. Create buttons
             PushButton myButton1 = panel.AddItem(btnData1) as PushButton;
             PushButton myButton2 = panel.AddItem(btnData2) as PushButton;
+            PushButton myButton3 = panel.AddItem(btnData3) as PushButton;
 
             // NOTE:
-            // To create a new tool, copy lines 35 and 39 and rename the variables to "btnData3" and "myButton3". 
-            // Change the name of the tool in the arguments of line 
+            // To create a new tool, copy lines 35 and 39 and rename the variables to "btnData3" and "myButton3".
+            // Change the name of the tool in the arguments of line
 
             return Result.Succeeded;
         }
